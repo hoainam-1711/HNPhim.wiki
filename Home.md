@@ -1,1 +1,1 @@
-<a href="https://share.gemini.google/K2y2ECGJ0PtZ" target="_blank" rel="noopener noreferrer">Welcome to the HNPhim wiki!</a>
+[Welcome to the HNPhim wiki!](https://share.gemini.google/K2y2ECGJ0PtZ)
